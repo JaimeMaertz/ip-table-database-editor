@@ -1,6 +1,6 @@
 {
     "av_manufacturers": [
-        "AMX", "Atlona", "Audinate", "Barco", "Biamp", "Bose", "BrightSign", "Christie", "Cisco", "ClearOne",
+        "AMX", "Atlona", "Audinate", "Audio-Technica", "Barco", "Biamp", "Bose", "BrightSign", "Christie", "Cisco", "ClearOne",
         "Crestron", "Crown", "Epson", "Extron", "Harman", "IAdea", "Icron", "K-Array", "Kramer",
         "LG", "Lutron", "Marshall", "MOTU", "NEC", "Netgear", "Panasonic", "Poly", "QSC", "Q-SYS", "Rauland-Borg",
         "Samsung", "Sharp", "Shure", "Sony", "Soundcraft", "Symetrix", "TP-Link", "Vaddio", "ViewSonic",
@@ -16,7 +16,7 @@
         ["MXA\\s?-?9\\d0|MXA\\s?-?710|MXA\\s?-?310", "Ceiling Mic"],
         ["MXWAP", "Mic Access Point"],
         ["MXWNDX|MXWNCS", "Mic Charger"],
-        ["ULXD4|QLXD4|SLXD4|AD4", "Wireless Mic Receiver"],
+        ["ULXD4|QLXD4|SLXD4|AD4|ATW-\\d", "Wireless Mic Receiver"],
         ["ANIUSB|ANI\\d", "Audio Interface"],
         ["P300|Tesira|Forte|Server-IO|DAN-1|Q-SYS Core|Core \\d", "DSP"],
         ["EX-UBT|USB-EXT", "USB Interface"],
